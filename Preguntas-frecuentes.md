@@ -1,4 +1,5 @@
-* ¿En qué consiste esta herramienta?
+* **¿En qué consiste esta herramienta?**
+
 `Es una guía sencilla para que dispongas de un modo sencillo de un plan de residios para tu espacio de coworking o oficina.`
 * ¿Cómo puedo utilizarlo?
 Del modo que quieras si sólo deseas utilizarlo para tener un plan de residuos. De hecho, la adaptación del mismo a tu espacio es uno de los objetivos.
