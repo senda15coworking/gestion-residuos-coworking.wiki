@@ -12,7 +12,7 @@
 
 > Es tan sencillo como abrir uno "issue" en GitHub. Si esto es una dificulta, contacta con nosotros por e-mail a través xyz@gmail.com
 
-* **¿Tengo que darme de alta en Github? **
+* **¿Tengo que darme de alta en Github?**
 
 > Es lo que te recomendamos para que facilitarnos a nosotros la gestión, a tí el seguimiento y al resto de los interesados el acceso a tu. Es fácil darse de alta. Te lo hemos traducido (enlace a otra página de Wiki).
 
