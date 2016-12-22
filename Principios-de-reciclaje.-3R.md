@@ -1,0 +1,1 @@
+Los tres principios son: A,B y C
