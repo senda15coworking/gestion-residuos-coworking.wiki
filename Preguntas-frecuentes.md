@@ -1,6 +1,12 @@
 * **¿Qué es un Plan de Gestión de Residuos?**
 > Un Plan de Gestión de Residuos (PGR) no es sino una herramienta para la correcta gestión de los residuos que se generan en un entorno concreto o derivados de una actividad.
 
+* **¿Me obliga la ley a tener un Plan de Gestión de Residuos?**
+> Existe obligación en ciertas actividades -por ejemplo, en el sector de la construcción, de realizar planes específicos para la gestión de los residuos como parte de las exigencias documentales o técnicas de actividades clasificadas. Pero NO existe una obligación generalizada y estándar sobre lo que es un PGR, ni tampoco la obligación de disponer de un PGR en los espacios de oficinas o coworking.
+
+* **¿Qué gano con un PGR en mi coworking u oficina?**
+> Los residuos son un aspecto presente en prácticamente cualquier actividad, ya sea social, industrial, laboral o doméstica. En el caso de las oficinas, disponer de un PGR nos permitirá realizar una correcta gestión de los residuos, mantener informados a los usuarios, mantener un local limpio, verificar su utilidad, mejorar nuestro comportamiento ambiental y en definitiva, realizar una gestión de calidad.
+
 * **¿En qué consiste esta herramienta?**
 
 > Es una guía sencilla para que dispongas de un modo sencillo de un plan de residuos para tu espacio de coworking o oficina.
