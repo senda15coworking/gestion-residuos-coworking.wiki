@@ -1,3 +1,6 @@
+* **¿Qué es un Plan de Gestión de Residuos?**
+> Un Plan de Gestión de Residuos (PGR) no es sino una herramienta para la correcta gestión de los residuos que se generan en un entorno concreto o derivados de una actividad.
+
 * **¿En qué consiste esta herramienta?**
 
 > Es una guía sencilla para que dispongas de un modo sencillo de un plan de residuos para tu espacio de coworking o oficina.
