@@ -22,6 +22,7 @@
 > Es tan sencillo como abrir un "issue" en GitHub. Si esto es una dificultad, contacta con nosotros por e-mail a través xyz@gmail.com
 
 
+
 * **¿Cómo puedo colaborar con esta iniciativa?**
 
 > Contacta con nosotros mediante GitHub o a través de email xyz@gmail.com
