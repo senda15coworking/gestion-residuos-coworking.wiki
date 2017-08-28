@@ -21,7 +21,7 @@
 
 > Es tan sencillo como abrir un "issue" en GitHub. Si esto es una dificultad, contacta con nosotros por e-mail a través xyz@gmail.com
 
-
+![Nuevo issue en el repositorio Github](https://github.com/senda15coworking/gestion-residuos-coworking/blob/master/wiki_images/newissue-senda15coworking_gestion-residuos-coworking.png)
 
 * **¿Cómo puedo colaborar con esta iniciativa?**
 
