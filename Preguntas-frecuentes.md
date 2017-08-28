@@ -31,5 +31,5 @@
 
 * **¿Tengo que darme de alta en Github?**
 
-> Es lo que te recomendamos para que facilitarnos a nosotros la gestión, a tí el seguimiento y al resto de los interesados el acceso a tu. Es fácil darse de alta. Te lo hemos traducido (enlace a otra página de Wiki).
+> Es lo que te recomendamos para que facilitarnos a nosotros la gestión, a tí el seguimiento y al resto de los interesados el acceso a tus inquietudes. [Es muy fácil darse de alta](https://github.com/join?source=header-home). Además es gratuito.
 
