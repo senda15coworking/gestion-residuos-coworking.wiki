@@ -15,7 +15,7 @@
 
 > Del modo que quieras si sólo deseas utilizarlo para tener un plan de residuos. De hecho, la adaptación del mismo a tu espacio es uno de los objetivos.
 
-> También eres libre de reutilizar y redistribuir este material respetando la licencia del proyecto (enlace).
+> También eres libre de reutilizar y redistribuir este material respetando la [licencia del proyecto](https://github.com/senda15coworking/gestion-residuos-coworking/blob/master/RESUMEN%20LICENCIA).
 
 * **¿Cómo puedo resolver las dudas que me surgen a la hora de implementarlo?**
 
