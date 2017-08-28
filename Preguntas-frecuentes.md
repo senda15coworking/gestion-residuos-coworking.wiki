@@ -24,7 +24,10 @@
 
 * **¿Cómo puedo colaborar con esta iniciativa?**
 
-Contacta con nosotros mediante GitHub o a través de email xyz@gmail.com
+> Contacta con nosotros mediante GitHub o a través de email xyz@gmail.com
+
+* **¿Por qué los documentos no están en formato de Microsoft Office?**
+> Un proyecto de conocimiento libre debe tener las menores barreras posibles. Si la documentación está en formato de MS Office (docx, xlsx, pptx) te obligamos a comprar o alquilar una licencia de MS Office y nuestros documentos no estarían en un formato abierto y estándar. Por eso publicamos nuestros documentos en el estándar internacional ODF ( que puedes abrir con [LibreOffice](https://es.libreoffice.org/) y otros programas de software libre), en PDF y en otros formatos estándar. 
 
 * **¿Tengo que darme de alta en Github?**
 
