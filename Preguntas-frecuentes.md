@@ -19,7 +19,7 @@
 
 * **¿Cómo puedo resolver las dudas que me surgen a la hora de implementarlo?**
 
-> Es tan sencillo como abrir uno "issue" en GitHub. Si esto es una dificultad, contacta con nosotros por e-mail a través xyz@gmail.com
+> Es tan sencillo como abrir un "issue" en GitHub. Si esto es una dificultad, contacta con nosotros por e-mail a través xyz@gmail.com
 
 
 * **¿Cómo puedo colaborar con esta iniciativa?**
