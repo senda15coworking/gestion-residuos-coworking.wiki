@@ -4,8 +4,9 @@ En el caso de los productores domésticos de residuos, como es el caso, debería
 
 **a) Reducción**
 
-b) Reutilización
-c) Reciclado
+**b) Reutilización**
+
+**c) Reciclado**
 
 Esta Regla universal nos recuerda que la primera acción a tener en cuenta es la reducción de los residuos. Es decir, debemos hacer lo posible por generar una menor cantidad de desechos. Si bien la sociedad española actual está lejos de alcanzar la generación nula de residuos o generación 0, cada vez se está concienciando más a la población de la importancia de esta primera acción. Iniciativas como la utilización de envases reutilizables, la reducción de los elementos “de usar y tirar” como bolsas o vasos de plástico, las campañas contra la sobreutilización de las impresoras, etc, están cada día más presentes.
 
