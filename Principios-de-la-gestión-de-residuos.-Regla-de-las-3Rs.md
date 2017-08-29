@@ -2,7 +2,8 @@ El modelo de gestión global en un Plan de Residuos debería respetar las fases 
 
 En el caso de los productores domésticos de residuos, como es el caso, debería aplicarse la conocida como Regla de las 3 Rs, que establece el siguiente orden de orden de prioridad:
 
-a) Reducción
+**a) Reducción**
+
 b) Reutilización
 c) Reciclado
 
