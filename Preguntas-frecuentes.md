@@ -13,7 +13,7 @@
 * **¿Por qué decimos gestión y no reciclaje?**
 > Los residuos que generamos recorren diferentes vías y tienen distintos destinos. Nuestro objetivo no es solamente reciclar los residuos, si no gestionarlos adecuadamente. En muchos casos será más importante reducir su generación, que su reciclado. Además, previa al reciclaje se encuentra la correcta separación de los deshechos: colocar cada uno en su lugar, y entregárselos a la entidad adecuada, para que después puedan reciclarse correctamente.
 Mediante esta herramienta podrás realizar todos los pasos necesarios para gestionar los residuos; y una parte de esa gestión será, sin duda, el reciclaje.
-También puedes consultar el apartado Principios de la gestión de residuos
+También puedes consultar el apartado [Principios de la gestión de residuos](https://github.com/senda15coworking/gestion-residuos-coworking/wiki/Principios-de-la-gesti%C3%B3n-de-residuos.-Regla-de-las-3Rs).
 
 * **¿Qué gano con un PGR en mi coworking u oficina?**
 > Los residuos son un aspecto presente en prácticamente cualquier actividad, ya sea social, industrial, laboral o doméstica. En el caso de las oficinas, disponer de un PGR nos permitirá realizar una correcta gestión de los residuos, mantener informados a los usuarios, mantener un local limpio, verificar su utilidad, mejorar nuestro comportamiento ambiental y en definitiva, realizar una gestión de calidad.
