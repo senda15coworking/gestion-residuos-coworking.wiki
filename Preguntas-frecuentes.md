@@ -30,13 +30,13 @@ También puedes consultar el apartado [Principios de la gestión de residuos](ht
 
 * **¿Cómo puedo resolver las dudas que me surgen a la hora de implementarlo?**
 
-> Es tan sencillo como abrir un "issue" en GitHub. Si esto es una dificultad, contacta con nosotros por e-mail a través xyz@gmail.com
+> Es tan sencillo como abrir un "issue" en GitHub. Si esto es una dificultad, contacta con nosotros por e-mail a través gestionderesiduoscoworking@gmail.com
 
 ![Nuevo issue en el repositorio Github](https://github.com/senda15coworking/gestion-residuos-coworking/blob/master/wiki_images/newissue-senda15coworking_gestion-residuos-coworking.png)
 
 * **¿Cómo puedo colaborar con esta iniciativa?**
 
-> Contacta con nosotros mediante GitHub o a través de email xyz@gmail.com
+> Contacta con nosotros mediante GitHub o a través de email gestionderesiduoscoworking@gmail.com
 
 * **¿Por qué los documentos no están en formato de Microsoft Office?**
 > Un proyecto de conocimiento libre debe tener las menores barreras posibles. Si la documentación está en formato de MS Office (docx, xlsx, pptx) te obligamos a comprar o alquilar una licencia de MS Office y nuestros documentos no estarían en un formato abierto y estándar. Por eso publicamos nuestros documentos en el estándar internacional ODF ( que puedes abrir con [LibreOffice](https://es.libreoffice.org/) y otros programas de software libre), en PDF y en otros formatos estándar. 
